@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff7f4">
+<title>برای مهتابِ من ❤️</title>
+<link type="text/css" rel="stylesheet" href="./file/default.css">
+<script type="text/javascript" src="./file/jquery.min.js"></script>
+<script type="text/javascript" src="./file/jscex.min.js"></script>
+<script type="text/javascript" src="./file/jscex-parser.js"></script>
+<script type="text/javascript" src="./file/jscex-jit.js"></script>
+<script type="text/javascript" src="./file/jscex-builderbase.min.js"></script>
+<script type="text/javascript" src="./file/jscex-async.min.js"></script>
+<script type="text/javascript" src="./file/jscex-async-powerpack.min.js"></script>
+<script type="text/javascript" src="./file/functions.js" charset="utf-8"></script>
+<script type="text/javascript" src="./file/love.js" charset="utf-8"></script>
+</head>
+<body>
+<div id="deco" aria-hidden="true"></div>
+
+<div id="main">
+  <div id="error">این صفحه با HTML5 ساخته شده است. لطفاً با نسخه‌ی جدید Chrome یا Firefox بازش کنید.</div>
+
+  <header id="hero">
+    <h1 id="hero-title">برای مهتابِ من ❤️</h1>
+    <p id="hero-sub">مهتاب جانم...</p>
+    <p id="hint">برای شروع، روی قلب کوچک وسط صفحه بزن ❤️</p>
+  </header>
+
+  <div id="stageOuter">
+    <div id="scene">
+      <div id="canvasBox">
+        <canvas id="canvas" width="1100" height="680"></canvas>
+      </div>
+
+      <div id="text">
+        <div id="code">
+          <span class="say letter-title">از روزی که تو آمدی...</span><br>
+          <span class="say">بعضی آدم‌ها بی‌خبر وارد زندگی‌ات می‌شوند، اما آرام‌آرام تبدیل به قشنگ‌ترین قسمت زندگی‌ات می‌شوند.</span><br>
+          <span class="say">تو برای من از همان آدم‌هایی، مهتاب جانم.</span><br>
+          <span class="say">از ۲۳ بهمن ۱۴۰۴، یک تاریخ برای من معنای دیگری پیدا کرد.</span><br>
+          <span class="say">از آن روز، اسم تو برایم فقط یک اسم نیست؛ یک حس قشنگ است.</span><br>
+          <span class="say">دوست دارم در روزهای خوبت کنارت بخندم.</span><br>
+          <span class="say">در روزهای سختت، شانه‌ای برای آرامشت باشم.</span><br>
+          <span class="say">دوست دارم هر روز، دلیل تازه‌ای برای لبخند زدنت پیدا کنم.</span><br>
+          <span class="say">شاید نتوانم همیشه بهترین کلمات دنیا را پیدا کنم، اما احساسم به تو واقعی است.</span><br>
+          <span class="say">اگر دوباره به روز اول برگردم، باز هم دوست دارم مسیر آشنایی‌ام به تو ختم شود.</span><br>
+          <span class="say letter-close">مهتاب، دوستت دارم؛ نه فقط برای امروز، بلکه برای تمام روزهایی که هنوز نیامده‌اند. ❤️</span><br>
+          <span class="say letter-sign"><span class="space"></span>با تمام عشق، برای مهتاب ❤️</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="letterHost"></div>
+
+  <section id="clock-box" aria-label="شمارنده">
+    <p class="clock-title">از ۲۳ بهمن ۱۴۰۴، ساعت ۱۰:۳۰ صبح...</p>
+    <div id="clock"></div>
+    <p class="clock-sub">از لحظه‌ای که قصه آشنایی من و مهتاب شروع شد ❤️</p>
+    <p class="clock-note">زمان می‌گذرد، اما قشنگی آن لحظه برای من هنوز زنده است.</p>
+  </section>
+
+  <section id="music-bar" aria-label="موسیقی">
+    <button id="music-btn" type="button" class="pill-btn" aria-pressed="false">
+      <span class="ico" aria-hidden="true">▶</span>
+      <span class="txt">یه موسیقی برای تو ❤️</span>
+    </button>
+    <label id="volume-wrap" for="music-vol">
+      <span class="vol-label">صدا</span>
+      <input id="music-vol" type="range" min="0" max="100" value="55" step="1">
+    </label>
+    <p id="music-msg" class="music-msg" role="status" aria-live="polite"></p>
+    <audio id="bgm" preload="none" loop></audio>
+  </section>
+
+  <section id="secret-wrap">
+    <button id="secret-btn" type="button" class="pill-btn secret-btn" aria-expanded="false" aria-controls="secret-box">
+      <span class="txt">یه حرف دیگه هم برات دارم... ❤️</span>
+    </button>
+    <div id="secret-box" class="secret-box" aria-hidden="true">
+      <p>مهتاب جانم...</p>
+      <p>شاید نتوانم تمام احساسم را در چند جمله خلاصه کنم، اما می‌خواهم بدانی که حضورت برای من ارزشمند است.</p>
+      <p>از اینکه مسیر آشنایی‌مان به تو رسید خوشحالم.</p>
+      <p>امیدوارم روزهای زیادی داشته باشیم که وقتی به عقب نگاه می‌کنیم، از خاطرات قشنگمان لبخند بزنیم.</p>
+      <p class="secret-last">دوستت دارم، مهتاب من. ❤️</p>
+    </div>
+  </section>
+</div>
+
+<script type="text/javascript">
+(function(){
+    var canvas = $('#canvas');
+
+    if (!canvas[0].getContext) {
+        $("#error").show();
+        return false;
+    }
+
+    var width = canvas.width();
+    var height = canvas.height();
+    canvas.attr("width", width);
+    canvas.attr("height", height);
+    var opts = {
+        seed: {
+            x: width / 2 - 20,
+            color: "rgb(190, 26, 37)",
+            scale: 2
+        },
+        branch: [
+            [535, 680, 570, 250, 500, 200, 30, 100, [
+                [540, 500, 455, 417, 340, 400, 13, 100, [
+                    [450, 435, 434, 430, 394, 395, 2, 40]
+                ]],
+                [550, 445, 600, 356, 680, 345, 12, 100, [
+                    [578, 400, 648, 409, 661, 426, 3, 80]
+                ]],
+                [539, 281, 537, 248, 534, 217, 3, 40],
+                [546, 397, 413, 247, 328, 244, 9, 80, [
+                    [427, 286, 383, 253, 371, 205, 2, 40],
+                    [498, 345, 435, 315, 395, 330, 4, 60]
+                ]],
+                [546, 357, 608, 252, 678, 221, 6, 100, [
+                    [590, 293, 646, 277, 648, 271, 2, 80]
+                ]]
+            ]]
+        ],
+        bloom: {
+            num: 700,
+            width: 1080,
+            height: 650,
+        },
+        footer: {
+            width: 1200,
+            height: 5,
+            speed: 10,
+        }
+    }
+
+    var tree = new Tree(canvas[0], width, height, opts);
+    var seed = tree.seed;
+    var foot = tree.footer;
+    var hold = 1;
+
+    function canvasPoint(e) {
+        var offset = canvas.offset();
+        return {
+            x: (e.pageX - offset.left) / stageScale,
+            y: (e.pageY - offset.top) / stageScale
+        };
+    }
+
+    function startJourney() {
+        hold = 0;
+        canvas.unbind("click").unbind("mousemove").removeClass("hand");
+        $("#hint").addClass("is-gone");
+    }
+
+    canvas.click(function () {
+        startJourney();
+    }).mousemove(function (e) {
+        if (!hold) {
+            return;
+        }
+        var p = canvasPoint(e);
+        canvas.toggleClass("hand", seed.hover(p.x, p.y));
+    });
+
+    // موبایل: لمس هر جای بوم هم قصه را شروع می‌کند
+    $("#canvasBox").on("click", function () {
+        if (hold) {
+            startJourney();
+        }
+    });
+
+    var seedAnimate = eval(Jscex.compile("async", function () {
+        seed.draw();
+        while (hold) {
+            $await(Jscex.Async.sleep(10));
+        }
+        while (seed.canScale()) {
+            seed.scale(0.95);
+            $await(Jscex.Async.sleep(10));
+        }
+        while (seed.canMove()) {
+            seed.move(0, 2);
+            foot.draw();
+            $await(Jscex.Async.sleep(10));
+        }
+    }));
+
+    var growAnimate = eval(Jscex.compile("async", function () {
+        do {
+            tree.grow();
+            $await(Jscex.Async.sleep(10));
+        } while (tree.canGrow());
+    }));
+
+    var flowAnimate = eval(Jscex.compile("async", function () {
+        do {
+            tree.flower(2);
+            $await(Jscex.Async.sleep(10));
+        } while (tree.canFlower());
+    }));
+
+    var moveAnimate = eval(Jscex.compile("async", function () {
+        tree.snapshot("p1", 240, 0, 610, 680);
+        while (tree.move("p1", 500, 0)) {
+            foot.draw();
+            $await(Jscex.Async.sleep(10));
+        }
+        foot.draw();
+        tree.snapshot("p2", 500, 0, 610, 680);
+
+        // 会有闪烁不得意这样做, (＞﹏＜)
+        canvas.parent().css("background", "url(" + tree.toDataURL('image/png') + ")");
+        canvas.css("background", "#ffe");
+        $await(Jscex.Async.sleep(300));
+        canvas.css("background", "none");
+    }));
+
+    var jumpAnimate = eval(Jscex.compile("async", function () {
+        while (true) {
+            tree.ctx.clearRect(0, 0, width, height);
+            tree.jump();
+            foot.draw();
+            $await(Jscex.Async.sleep(25));
+        }
+    }));
+
+    var textAnimate = eval(Jscex.compile("async", function () {
+        $("#text").addClass("is-visible").show();
+        $("#code").show().typewriter();
+        $("#clock-box").fadeIn(700);
+        timeElapse();
+        window.setInterval(timeElapse, 1000);
+    }));
+
+    var runAsync = eval(Jscex.compile("async", function () {
+        $await(seedAnimate());
+        $await(growAnimate());
+        $await(flowAnimate());
+        $await(moveAnimate());
+
+        textAnimate().start();
+
+        $await(jumpAnimate());
+    }));
+
+    runAsync().start();
+})();
+</script>
+</body>
+</html>
